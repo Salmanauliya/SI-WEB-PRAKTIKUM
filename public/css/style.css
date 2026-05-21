@@ -1,0 +1,146 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f8f9fa;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.produk-card {
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    background-color: #fff;
+}
+.produk-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 30px rgba(0,0,0,0.15) !important;
+}
+
+.image-container {
+    background-color: #f8f8f8;
+    padding: 15px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 2px solid #dc3545;
+}
+
+.product-image {
+    width: 100%;
+    height: auto;
+    max-height: 250px; 
+    object-fit: contain; 
+    transition: transform 0.5s ease;
+}
+.produk-card:hover .product-image {
+    transform: scale(1.03);
+}
+
+.card-body {
+    padding: 1.5rem 1.25rem;
+}
+
+.badge-category {
+    background-color: #e9ecef;
+    color: #212529;
+    padding: 12px 28px;
+    border-radius: 40px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    cursor: default;
+    display: inline-block;
+    border: 1px solid transparent;
+}
+.badge-category:hover {
+    background-color: #ced4da;
+    border-color: #adb5bd;
+    cursor: pointer;
+}
+
+/* Badge khusus di dalam hero */
+.badge-hero {
+    background-color: rgba(255, 255, 255, 0.9) !important;
+    color: #212529 !important;
+    border: none;
+    backdrop-filter: blur(2px);
+    font-weight: 600;
+}
+.badge-hero:hover {
+    background-color: rgba(255, 255, 255, 1) !important;
+}
+
+/* Input group */
+.input-group .btn-primary {
+    background-color: #dc3545;
+    border: none;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+.input-group .btn-primary:hover {
+    background-color: #bb2d3b;
+}
+
+.text-primary {
+    color: #dc3545 !important;
+}
+
+footer {
+    margin-top: 3rem;
+}
+
+.hero-section {
+    position: relative;
+    background: linear-gradient(135deg, rgba(102,126,234,0.8) 0%, rgba(118,75,162,0.8) 100%);
+    overflow: hidden;
+    padding: 60px 0;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('../assets/HW.png') no-repeat center center;
+    background-size: cover;
+    opacity: 0.35;
+    z-index: 1;
+}
+
+.summary-card {
+    transition: transform 0.2s;
+}
+.summary-card:hover {
+    transform: scale(1.05);
+}
+
+/* Dark mode */
+.dark-mode {
+    background-color: #121212 !important;
+    color: #ffffff !important;
+}
+
+.dark-mode .produk-card {
+    background-color: #1e1e1e !important;
+    color: #ffffff !important;
+}
+
+.dark-mode .badge-category {
+    background-color: #333 !important;
+    color: #fff !important;
+}
+
+.dark-mode .badge-hero {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    color: #fff !important;
+}
+
+.dark-mode .summary-card {
+    background-color: #1e1e1e !important;
+    color: #fff !important;
+}
+
+.dark-mode .hero-section {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+}
